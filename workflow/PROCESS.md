@@ -28,8 +28,7 @@ README.md         Основной single-page мануал
 assets/photos/    Исходные фото и тестовые кадры
 assets/examples/  Иллюстрации и примеры для мануала
 workflow/         Файлы состояния и handoff
-AGENTS.md         Правила для Codex и других агентов
-CLAUDE.md         Быстрый вход для Claude Code
+AGENTS.md         Правила и быстрый вход для всех агентов
 ```
 
 Правила примеров: [../assets/examples/README.md](../assets/examples/README.md)
